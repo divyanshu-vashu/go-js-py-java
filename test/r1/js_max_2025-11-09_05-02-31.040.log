@@ -1,0 +1,52 @@
+2025/11/09 05:02:31 Starting performance test. Log file: /Users/vashusingh/Documents/Coding/project/blog/test/js_max_2025-11-09_05-02-31.040.log
+2025/11/09 05:02:31 Configuration: mode=max, port=3000, parallelLevels=[10]
+2025/11/09 05:02:31 
+=====================================================
+2025/11/09 05:02:31           Running Sequential Baseline Suite
+2025/11/09 05:02:31 =====================================================
+2025/11/09 05:02:31 
+--- Running Basic Root Test (/) ---
+2025/11/09 05:02:31 [PASS] Request for Basic Root Test (/) | Status: 200 | Time: 20.271875ms
+2025/11/09 05:02:31 
+--- Running Basic Count Test (/count) ---
+2025/11/09 05:02:31 [PASS] Request for Basic Count Test (/count) | Status: 200 | Time: 3.116917ms
+2025/11/09 05:02:31 
+--- Running Basic Fib Test (/fib) ---
+2025/11/09 05:03:43 [PASS] Request for Basic Fib Test (/fib) | Status: 200 | Time: 1m12.442219792s
+2025/11/09 05:03:43 
+=====================================================
+2025/11/09 05:03:43        Running Parallel Fibonacci Test (Concurrency: 10)
+2025/11/09 05:03:43 
+=====================================================
+2025/11/09 05:07:05 [PASS] Request 10 | Status: 200 | Time: 3m22.267863167s
+2025/11/09 05:07:05 [PASS] Request 1 | Status: 200 | Time: 3m22.327230125s
+2025/11/09 05:07:06 [PASS] Request 5 | Status: 200 | Time: 3m22.640184125s
+2025/11/09 05:07:06 [PASS] Request 7 | Status: 200 | Time: 3m22.850898833s
+2025/11/09 05:07:06 [PASS] Request 3 | Status: 200 | Time: 3m22.852236167s
+2025/11/09 05:07:06 [PASS] Request 4 | Status: 200 | Time: 3m22.9841885s
+2025/11/09 05:07:06 [PASS] Request 2 | Status: 200 | Time: 3m22.987461333s
+2025/11/09 05:07:06 [PASS] Request 8 | Status: 200 | Time: 3m22.992636833s
+2025/11/09 05:07:06 [PASS] Request 6 | Status: 200 | Time: 3m23.034481875s
+2025/11/09 05:07:06 [PASS] Request 9 | Status: 200 | Time: 3m23.047451542s
+2025/11/09 05:07:06 
+=====================================================
+          Performance Test Summary
+=====================================================
+Test Type:         Parallel Fibonacci
+Concurrency Level: 10
+Timestamp:         Sun, 09 Nov 2025 05:07:06 IST
+-----------------------------------------------------
+Total Requests:    10
+Successful:        10
+Failed:            0
+Total Test Time:   203.0478s
+-----------------------------------------------------
+Response Times:
+  Average:         202798.4632ms
+  Min:             202267.8630ms
+  Max:             203047.4510ms
+  RPS (Req/Sec):   0.05
+=====================================================
+
+2025/11/09 05:07:06 
+✅ All tests completed.

@@ -1,0 +1,15 @@
+~/Documents/Coding/project/blog/gop ❯ go run main.go
+
+Running Fibonacci tasks using goroutines...
+
+fib(100) is taking too long
+fib(10) = 55 in time taken 0.0120 ms
+fib(1) = 1 in time taken 0.0000 ms
+fib(25) = 75025 in time taken 0.2660 ms
+fib(37) = 24157817 in time taken 109.5440 ms
+fib(43) = 433494437 in time taken 1861.4850 ms
+fib(46) = 1836311903 in time taken 7451.5580 ms
+fib(48) = 4807526976 in time taken 18885.1230 ms
+fib(50) = 12586269025 in time taken 46650.9020 ms
+
+✅ All tasks completed.

@@ -1,0 +1,17 @@
+2025/11/09 04:57:09 Starting performance test. Log file: /Users/vashusingh/Documents/Coding/project/blog/test/golang_normal_2025-11-09_04-57-09.449.log
+2025/11/09 04:57:09 Configuration: mode=normal, port=8080, parallelLevels=[10 100]
+2025/11/09 04:57:09 
+=====================================================
+2025/11/09 04:57:09           Running Sequential Baseline Suite
+2025/11/09 04:57:09 =====================================================
+2025/11/09 04:57:09 
+--- Running Basic Root Test (/) ---
+2025/11/09 04:57:09 [PASS] Request for Basic Root Test (/) | Status: 200 | Time: 5.443833ms
+2025/11/09 04:57:09 
+--- Running Basic Count Test (/count) ---
+2025/11/09 04:57:09 [PASS] Request for Basic Count Test (/count) | Status: 200 | Time: 806.167µs
+2025/11/09 04:57:09 
+--- Running Basic Fib Test (/fib) ---
+2025/11/09 04:57:35 [PASS] Request for Basic Fib Test (/fib) | Status: 200 | Time: 26.434090167s
+2025/11/09 04:57:35 
+✅ All tests completed.

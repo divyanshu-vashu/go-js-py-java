@@ -1,0 +1,153 @@
+package main
+
+import (
+	"encoding/json"
+	"fmt"
+	"log"
+	"strings"
+	"sync"
+
+	"github.com/valyala/fasthttp"
+)
+
+// fib is the slow, naive recursive Fibonacci function.
+// This is intentionally inefficient to match the benchmark's requirements.
+// WARNING: This will be extremely slow for n > 40.
+func fib(n int) int {
+	if n <= 1 {
+		return n
+	}
+	return fib(n-1) + fib(n-2)
+}
+
+// Result struct to hold the outcome from each concurrent task.
+// Using a struct is often clearer than map[int]int for channels.
+type Result struct {
+	N   int
+	Fib int
+	Msg string // To hold messages like "skipped"
+}
+
+// runFib is our concurrent task runner, equivalent to 'fib-worker.js'.
+// It calculates fib(n) and sends the result to a channel.
+func runFib(n int, wg *sync.WaitGroup, resultsChan chan<- Result) {
+	// defer wg.Done() ensures the WaitGroup counter is decremented when the goroutine finishes.
+	defer wg.Done()
+
+	// This check mirrors the logic in the Node.js example.
+	if n > 50 {
+		log.Printf("[Worker] Skipping fib(%d) as it is too large", n)
+		resultsChan <- Result{N: n, Fib: 0, Msg: "skipped (too large)"}
+		return
+	}
+
+	log.Printf("[Worker] Starting calculation for fib(%d)", n)
+	result := fib(n)
+	log.Printf("[Worker] Finished calculation for fib(%d)", n)
+	resultsChan <- Result{N: n, Fib: result}
+}
+
+// countVowelsPerSentence splits a paragraph by sentences and counts vowels in each.
+// This now returns a slice of integers, matching the JS logic.
+func countVowelsPerSentence(paragraph string) []int {
+	// Split by '.' to get sentences.
+	sentences := strings.Split(paragraph, ".")
+	vowelCounts := []int{}
+	vowels := "aeiouAEIOU"
+
+	for _, sentence := range sentences {
+		// Ensure we don't process empty strings from trailing periods.
+		if strings.TrimSpace(sentence) == "" {
+			continue
+		}
+		count := 0
+		for _, char := range sentence {
+			if strings.ContainsRune(vowels, char) {
+				count++
+			}
+		}
+		vowelCounts = append(vowelCounts, count)
+	}
+	return vowelCounts
+}
+
+// --- Fasthttp Handlers ---
+
+func requestHandler(ctx *fasthttp.RequestCtx) {
+	switch string(ctx.Path()) {
+	case "/":
+		log.Println("Received GET request for /")
+		fmt.Fprint(ctx, "Hello world")
+	case "/count":
+		countHandler(ctx)
+	case "/fib":
+		fibHandler(ctx)
+	default:
+		ctx.Error("Unsupported path", fasthttp.StatusNotFound)
+	}
+}
+
+func countHandler(ctx *fasthttp.RequestCtx) {
+	log.Println("Received POST request for /count")
+	if !ctx.IsPost() {
+		ctx.Error("Only POST requests are allowed", fasthttp.StatusMethodNotAllowed)
+		return
+	}
+
+	paragraph := string(ctx.PostBody())
+	counts := countVowelsPerSentence(paragraph)
+
+	ctx.SetContentType("application/json")
+	json.NewEncoder(ctx).Encode(counts)
+}
+
+func fibHandler(ctx *fasthttp.RequestCtx) {
+	log.Println("Received POST request for /fib")
+	if !ctx.IsPost() {
+		ctx.Error("Only POST requests are allowed", fasthttp.StatusMethodNotAllowed)
+		return
+	}
+
+	paragraph := string(ctx.PostBody())
+	numbersToCalculate := countVowelsPerSentence(paragraph)
+	log.Printf("[Main] Vowel counts to process: %v", numbersToCalculate)
+
+	var wg sync.WaitGroup
+	// Create a buffered channel to prevent goroutines from blocking.
+	resultsChan := make(chan Result, len(numbersToCalculate))
+
+	// Launch a goroutine for each number, just like a worker thread for each number in JS.
+	for _, n := range numbersToCalculate {
+		wg.Add(1) // Increment the WaitGroup counter.
+		go runFib(n, &wg, resultsChan)
+	}
+
+	// Wait for all the goroutines to finish their execution. This is the equivalent of Promise.all().
+	log.Println("[Main] Waiting for all workers (goroutines) to finish...")
+	wg.Wait()
+	log.Println("[Main] All workers finished.")
+
+	// Close the channel since no more results will be sent.
+	close(resultsChan)
+
+	// Collect all the results from the channel.
+	finalResult := make(map[int]interface{})
+	for result := range resultsChan {
+		if result.Msg != "" {
+			finalResult[result.N] = result.Msg
+		} else {
+			finalResult[result.N] = result.Fib
+		}
+	}
+
+	ctx.SetContentType("application/json")
+	json.NewEncoder(ctx).Encode(finalResult)
+}
+
+func main() {
+	// Using port 8080 as per the original problem description.
+	fmt.Println("Starting server on port 8000...")
+	if err := fasthttp.ListenAndServe(":8000", requestHandler); err != nil {
+		log.Fatalf("Error in ListenAndServe: %s", err)
+	}
+}

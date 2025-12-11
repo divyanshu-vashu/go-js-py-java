@@ -1,0 +1,8 @@
+{
+  "type": "module",
+  "dependencies": {
+    "express": "^5.1.0",
+    "perf_hooks": "^0.0.1",
+    "piscina": "^5.1.4"
+  }
+}

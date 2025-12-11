@@ -1,0 +1,142 @@
+2025/11/09 05:17:24 Starting performance test. Log file: /Users/vashusingh/Documents/Coding/project/blog/test/java_max_100_2025-11-09_05-17-24.089.log
+2025/11/09 05:17:24 Configuration: mode=max, port=8080, parallelLevels=100
+2025/11/09 05:17:24 
+=====================================================
+2025/11/09 05:17:24           Running Sequential Baseline Suite
+2025/11/09 05:17:24 =====================================================
+2025/11/09 05:17:24 
+--- Running Basic Root Test (/) ---
+2025/11/09 05:17:24 [PASS] Request for Basic Root Test (/) | Status: 200 | Time: 22.361ms
+2025/11/09 05:17:24 
+--- Running Basic Count Test (/count) ---
+2025/11/09 05:17:24 [PASS] Request for Basic Count Test (/count) | Status: 200 | Time: 10.485375ms
+2025/11/09 05:17:24 
+--- Running Basic Fib Test (/fib) ---
+2025/11/09 05:17:44 [PASS] Request for Basic Fib Test (/fib) | Status: 200 | Time: 20.177516334s
+2025/11/09 05:17:44 
+=====================================================
+2025/11/09 05:17:44        Running Parallel Fibonacci Test (Concurrency: 100)
+2025/11/09 05:17:44 
+=====================================================
+2025/11/09 05:18:15 [PASS] Request 76 | Status: 200 | Time: 31.346462125s
+2025/11/09 05:18:16 [PASS] Request 1 | Status: 200 | Time: 31.702301917s
+2025/11/09 05:18:16 [PASS] Request 62 | Status: 200 | Time: 32.047593958s
+2025/11/09 05:18:16 [PASS] Request 78 | Status: 200 | Time: 32.317865708s
+2025/11/09 05:18:18 [PASS] Request 54 | Status: 200 | Time: 34.135797292s
+2025/11/09 05:18:19 [PASS] Request 3 | Status: 200 | Time: 35.105313375s
+2025/11/09 05:18:22 [PASS] Request 100 | Status: 200 | Time: 38.101705584s
+2025/11/09 05:18:28 [PASS] Request 52 | Status: 200 | Time: 44.618272209s
+2025/11/09 05:18:51 [PASS] Request 77 | Status: 200 | Time: 1m6.924963959s
+2025/11/09 05:18:52 [PASS] Request 84 | Status: 200 | Time: 1m7.768449958s
+2025/11/09 05:18:55 [PASS] Request 79 | Status: 200 | Time: 1m10.849015791s
+2025/11/09 05:18:55 [PASS] Request 53 | Status: 200 | Time: 1m10.909110583s
+2025/11/09 05:18:57 [PASS] Request 86 | Status: 200 | Time: 1m13.670301s
+2025/11/09 05:19:00 [PASS] Request 80 | Status: 200 | Time: 1m16.55229625s
+2025/11/09 05:19:04 [PASS] Request 56 | Status: 200 | Time: 1m20.143900333s
+2025/11/09 05:19:08 [PASS] Request 23 | Status: 200 | Time: 1m24.420461084s
+2025/11/09 05:19:28 [PASS] Request 69 | Status: 200 | Time: 1m44.065370209s
+2025/11/09 05:19:31 [PASS] Request 63 | Status: 200 | Time: 1m47.485229167s
+2025/11/09 05:19:32 [PASS] Request 81 | Status: 200 | Time: 1m48.505984875s
+2025/11/09 05:19:34 [PASS] Request 11 | Status: 200 | Time: 1m50.310524s
+2025/11/09 05:19:38 [PASS] Request 9 | Status: 200 | Time: 1m54.58361325s
+2025/11/09 05:19:41 [PASS] Request 65 | Status: 200 | Time: 1m57.393628917s
+2025/11/09 05:19:46 [PASS] Request 29 | Status: 200 | Time: 2m1.955466541s
+2025/11/09 05:19:51 [PASS] Request 7 | Status: 200 | Time: 2m6.823818s
+2025/11/09 05:20:09 [PASS] Request 71 | Status: 200 | Time: 2m24.713996041s
+2025/11/09 05:20:10 [PASS] Request 5 | Status: 200 | Time: 2m26.296319125s
+2025/11/09 05:20:12 [PASS] Request 6 | Status: 200 | Time: 2m28.495176625s
+2025/11/09 05:20:15 [PASS] Request 68 | Status: 200 | Time: 2m31.285068959s
+2025/11/09 05:20:17 [PASS] Request 22 | Status: 200 | Time: 2m33.69460475s
+2025/11/09 05:20:23 [PASS] Request 64 | Status: 200 | Time: 2m39.622139458s
+2025/11/09 05:20:30 [PASS] Request 93 | Status: 200 | Time: 2m45.959316792s
+2025/11/09 05:20:34 [PASS] Request 55 | Status: 200 | Time: 2m49.896619833s
+2025/11/09 05:20:51 [PASS] Request 67 | Status: 200 | Time: 3m7.544685542s
+2025/11/09 05:20:53 [PASS] Request 75 | Status: 200 | Time: 3m8.733959708s
+2025/11/09 05:20:58 [PASS] Request 24 | Status: 200 | Time: 3m14.445867417s
+2025/11/09 05:21:01 [PASS] Request 25 | Status: 200 | Time: 3m17.206941667s
+2025/11/09 05:21:04 [PASS] Request 92 | Status: 200 | Time: 3m20.612904042s
+2025/11/09 05:21:11 [PASS] Request 17 | Status: 200 | Time: 3m27.155611542s
+2025/11/09 05:21:15 [PASS] Request 66 | Status: 200 | Time: 3m31.099097708s
+2025/11/09 05:21:19 [PASS] Request 13 | Status: 200 | Time: 3m35.180414709s
+2025/11/09 05:21:33 [PASS] Request 37 | Status: 200 | Time: 3m49.17383525s
+2025/11/09 05:21:37 [PASS] Request 15 | Status: 200 | Time: 3m53.337549417s
+2025/11/09 05:21:41 [PASS] Request 10 | Status: 200 | Time: 3m57.408402875s
+2025/11/09 05:21:46 [PASS] Request 97 | Status: 200 | Time: 4m1.724831667s
+2025/11/09 05:21:51 [PASS] Request 58 | Status: 200 | Time: 4m6.702937042s
+2025/11/09 05:21:55 [PASS] Request 28 | Status: 200 | Time: 4m11.655202375s
+2025/11/09 05:22:00 [PASS] Request 16 | Status: 200 | Time: 4m15.910990792s
+2025/11/09 05:22:03 [PASS] Request 31 | Status: 200 | Time: 4m19.362225416s
+2025/11/09 05:22:17 [PASS] Request 42 | Status: 200 | Time: 4m32.897768083s
+2025/11/09 05:22:20 [PASS] Request 35 | Status: 200 | Time: 4m36.698069417s
+2025/11/09 05:22:25 [PASS] Request 85 | Status: 200 | Time: 4m41.2874575s
+2025/11/09 05:22:29 [PASS] Request 40 | Status: 200 | Time: 4m45.078870041s
+2025/11/09 05:22:34 [PASS] Request 94 | Status: 200 | Time: 4m49.85071925s
+2025/11/09 05:22:38 [PASS] Request 2 | Status: 200 | Time: 4m53.953331125s
+2025/11/09 05:22:43 [PASS] Request 88 | Status: 200 | Time: 4m58.908230042s
+2025/11/09 05:22:46 [PASS] Request 74 | Status: 200 | Time: 5m2.104276583s
+2025/11/09 05:22:59 [PASS] Request 83 | Status: 200 | Time: 5m15.683857958s
+2025/11/09 05:23:03 [PASS] Request 38 | Status: 200 | Time: 5m19.688128541s
+2025/11/09 05:23:08 [PASS] Request 32 | Status: 200 | Time: 5m24.173210708s
+2025/11/09 05:23:11 [PASS] Request 72 | Status: 200 | Time: 5m27.639851375s
+2025/11/09 05:23:16 [PASS] Request 46 | Status: 200 | Time: 5m32.257562833s
+2025/11/09 05:23:21 [PASS] Request 4 | Status: 200 | Time: 5m37.57961275s
+2025/11/09 05:23:26 [PASS] Request 91 | Status: 200 | Time: 5m41.922856291s
+2025/11/09 05:23:29 [PASS] Request 26 | Status: 200 | Time: 5m45.48596525s
+2025/11/09 05:23:42 [PASS] Request 43 | Status: 200 | Time: 5m58.09743675s
+2025/11/09 05:23:47 [PASS] Request 20 | Status: 200 | Time: 6m3.224421458s
+2025/11/09 05:23:51 [PASS] Request 90 | Status: 200 | Time: 6m6.877806s
+2025/11/09 05:23:56 [PASS] Request 73 | Status: 200 | Time: 6m11.777347875s
+2025/11/09 05:23:59 [PASS] Request 99 | Status: 200 | Time: 6m15.592568s
+2025/11/09 05:24:05 [PASS] Request 51 | Status: 200 | Time: 6m20.974846333s
+2025/11/09 05:24:10 [PASS] Request 87 | Status: 200 | Time: 6m25.962200417s
+2025/11/09 05:24:12 [PASS] Request 41 | Status: 200 | Time: 6m28.66924525s
+2025/11/09 05:24:25 [PASS] Request 98 | Status: 200 | Time: 6m41.203568125s
+2025/11/09 05:24:30 [PASS] Request 36 | Status: 200 | Time: 6m46.614024708s
+2025/11/09 05:24:34 [PASS] Request 57 | Status: 200 | Time: 6m50.020049458s
+2025/11/09 05:24:39 [PASS] Request 33 | Status: 200 | Time: 6m54.989443417s
+2025/11/09 05:24:43 [PASS] Request 12 | Status: 200 | Time: 6m59.060568875s
+2025/11/09 05:24:48 [PASS] Request 95 | Status: 200 | Time: 7m4.105852625s
+2025/11/09 05:24:51 [PASS] Request 39 | Status: 200 | Time: 7m7.167597125s
+2025/11/09 05:24:56 [PASS] Request 48 | Status: 200 | Time: 7m12.353078917s
+2025/11/09 05:25:07 [PASS] Request 34 | Status: 200 | Time: 7m23.630490334s
+2025/11/09 05:25:13 [PASS] Request 47 | Status: 200 | Time: 7m29.24364075s
+2025/11/09 05:25:17 [PASS] Request 14 | Status: 200 | Time: 7m33.094662167s
+2025/11/09 05:25:22 [PASS] Request 70 | Status: 200 | Time: 7m37.90752575s
+2025/11/09 05:25:24 [PASS] Request 61 | Status: 200 | Time: 7m40.59560575s
+2025/11/09 05:25:29 [PASS] Request 50 | Status: 200 | Time: 7m45.625094292s
+2025/11/09 05:25:33 [PASS] Request 89 | Status: 200 | Time: 7m49.167493167s
+2025/11/09 05:25:38 [PASS] Request 18 | Status: 200 | Time: 7m54.165949916s
+2025/11/09 05:25:50 [PASS] Request 30 | Status: 200 | Time: 8m5.945101708s
+2025/11/09 05:25:57 [PASS] Request 60 | Status: 200 | Time: 8m12.762464958s
+2025/11/09 05:26:00 [PASS] Request 44 | Status: 200 | Time: 8m15.884033958s
+2025/11/09 05:26:04 [PASS] Request 45 | Status: 200 | Time: 8m19.985210583s
+2025/11/09 05:26:08 [PASS] Request 21 | Status: 200 | Time: 8m24.561251667s
+2025/11/09 05:26:12 [PASS] Request 96 | Status: 200 | Time: 8m28.184350125s
+2025/11/09 05:26:15 [PASS] Request 49 | Status: 200 | Time: 8m31.625130208s
+2025/11/09 05:26:20 [PASS] Request 59 | Status: 200 | Time: 8m35.738315083s
+2025/11/09 05:26:28 [PASS] Request 82 | Status: 200 | Time: 8m43.824016167s
+2025/11/09 05:26:32 [PASS] Request 8 | Status: 200 | Time: 8m47.939140708s
+2025/11/09 05:26:34 [PASS] Request 19 | Status: 200 | Time: 8m50.216625583s
+2025/11/09 05:26:36 [PASS] Request 27 | Status: 200 | Time: 8m52.472037375s
+2025/11/09 05:26:36 
+=====================================================
+          Performance Test Summary
+=====================================================
+Test Type:         Parallel Fibonacci
+Concurrency Level: 100
+Timestamp:         Sun, 09 Nov 2025 05:26:36 IST
+-----------------------------------------------------
+Total Requests:    100
+Successful:        100
+Failed:            0
+Total Test Time:   532.4731s
+-----------------------------------------------------
+Response Times:
+  Average:         276534.2411ms
+  Min:             31346.4620ms
+  Max:             532472.0370ms
+  RPS (Req/Sec):   0.19
+=====================================================
+
+2025/11/09 05:26:36 
+✅ All tests completed.

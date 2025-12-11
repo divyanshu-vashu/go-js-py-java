@@ -1,0 +1,40 @@
+2025/11/09 10:30:31 Starting performance test. Log file: /Users/vashusingh/Documents/Coding/project/blog/test/golang_max_100_2025-11-09_10-30-31.021.log
+2025/11/09 10:30:31 Configuration: mode=max, port=8080, parallelLevels=100
+2025/11/09 10:30:31 
+=====================================================
+2025/11/09 10:30:31           Running Sequential Baseline Suite
+2025/11/09 10:30:31 =====================================================
+2025/11/09 10:30:31 
+--- Running Basic Root Test (/) ---
+2025/11/09 10:30:31 [PASS] Request for Basic Root Test (/) | Status: 200 | Time: 3.199208ms
+2025/11/09 10:30:31 
+--- Running Basic Count Test (/count) ---
+2025/11/09 10:30:31 [PASS] Request for Basic Count Test (/count) | Status: 200 | Time: 796µs
+2025/11/09 10:30:31 
+--- Running Basic Fib Test (/fib) ---
+2025/11/09 10:31:05 [PASS] Request for Basic Fib Test (/fib) | Status: 200 | Time: 34.261247042s
+2025/11/09 10:31:05 
+=====================================================
+2025/11/09 10:31:05        Running Parallel Fibonacci Test (Concurrency: 100)
+2025/11/09 10:31:05 
+=====================================================
+2025/11/09 10:32:21 [PASS] Request 24 | Status: 200 | Time: 1m16.394692375s
+2025/11/09 10:32:22 [PASS] Request 34 | Status: 200 | Time: 1m17.697676166s
+2025/11/09 10:32:22 [PASS] Request 6 | Status: 200 | Time: 1m17.69807775s
+2025/11/09 10:32:22 [PASS] Request 4 | Status: 200 | Time: 1m17.697799916s
+2025/11/09 10:32:22 [PASS] Request 16 | Status: 200 | Time: 1m17.697651541s
+2025/11/09 10:32:28 [PASS] Request 35 | Status: 200 | Time: 1m23.20660075s
+2025/11/09 10:32:28 [PASS] Request 31 | Status: 200 | Time: 1m23.250206917s
+2025/11/09 10:32:28 [PASS] Request 80 | Status: 200 | Time: 1m23.279644125s
+2025/11/09 10:33:03 [PASS] Request 97 | Status: 200 | Time: 1m58.121829792s
+2025/11/09 10:33:03 [PASS] Request 7 | Status: 200 | Time: 1m58.122490708s
+2025/11/09 10:33:03 [PASS] Request 39 | Status: 200 | Time: 1m58.146632416s
+2025/11/09 10:33:03 [PASS] Request 22 | Status: 200 | Time: 1m58.147076333s
+2025/11/09 10:33:03 [PASS] Request 55 | Status: 200 | Time: 1m58.147062417s
+2025/11/09 10:33:03 [PASS] Request 64 | Status: 200 | Time: 1m58.146867083s
+2025/11/09 10:33:03 [PASS] Request 49 | Status: 200 | Time: 1m58.146959958s
+2025/11/09 10:33:03 [PASS] Request 11 | Status: 200 | Time: 1m58.147377375s
+2025/11/09 10:33:03 [PASS] Request 50 | Status: 200 | Time: 1m58.146933333s
+2025/11/09 10:33:03 [PASS] Request 100 | Status: 200 | Time: 1m58.14766875s
+2025/11/09 10:33:03 [PASS] Request 5 | Status: 200 | Time: 1m58.147630625s
+2025/11/09 10:33:03 [PASS] Request 89 | Status: 200 | Time: 1m58.147117334s

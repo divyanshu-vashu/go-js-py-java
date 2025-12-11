@@ -1,0 +1,142 @@
+2025/11/09 14:10:17 Starting performance test. Log file: /Users/vashusingh/Documents/Coding/project/blog/test/python_max_100_2025-11-09_14-10-17.133.log
+2025/11/09 14:10:17 Configuration: mode=max, port=8000, parallelLevels=100
+2025/11/09 14:10:17 
+=====================================================
+2025/11/09 14:10:17           Running Sequential Baseline Suite
+2025/11/09 14:10:17 =====================================================
+2025/11/09 14:10:17 
+--- Running Basic Root Test (/) ---
+2025/11/09 14:10:17 [PASS] Request for Basic Root Test (/) | Status: 200 | Time: 3.854834ms
+2025/11/09 14:10:17 
+--- Running Basic Count Test (/count) ---
+2025/11/09 14:10:17 [PASS] Request for Basic Count Test (/count) | Status: 200 | Time: 1.973666ms
+2025/11/09 14:10:17 
+--- Running Basic Fib Test (/fib) ---
+2025/11/09 14:27:31 [PASS] Request for Basic Fib Test (/fib) | Status: 200 | Time: 17m14.120831375s
+2025/11/09 14:27:31 
+=====================================================
+2025/11/09 14:27:31        Running Parallel Fibonacci Test (Concurrency: 100)
+2025/11/09 14:27:31 
+=====================================================
+2025/11/09 15:06:12 [PASS] Request 33 | Status: 200 | Time: 32m56.91072325s
+2025/11/09 15:06:14 [PASS] Request 2 | Status: 200 | Time: 32m58.695596375s
+2025/11/09 15:06:16 [PASS] Request 17 | Status: 200 | Time: 33m0.349523834s
+2025/11/09 15:06:25 [PASS] Request 43 | Status: 200 | Time: 33m8.991603625s
+2025/11/09 15:09:14 [PASS] Request 18 | Status: 200 | Time: 35m58.79275825s
+2025/11/09 15:09:24 [PASS] Request 9 | Status: 200 | Time: 36m8.524116458s
+2025/11/09 15:12:17 [PASS] Request 7 | Status: 200 | Time: 39m1.527937291s
+2025/11/09 15:18:13 [PASS] Request 8 | Status: 200 | Time: 44m57.586947083s
+2025/11/09 15:40:10 [PASS] Request 4 | Status: 200 | Time: 1h6m54.564428333s
+2025/11/09 15:40:23 [PASS] Request 100 | Status: 200 | Time: 1h7m7.006010541s
+2025/11/09 15:43:09 [PASS] Request 12 | Status: 200 | Time: 1h9m53.604305292s
+2025/11/09 15:43:31 [PASS] Request 32 | Status: 200 | Time: 1h10m15.098048417s
+2025/11/09 15:46:05 [PASS] Request 11 | Status: 200 | Time: 1h12m49.533892708s
+2025/11/09 15:49:04 [PASS] Request 3 | Status: 200 | Time: 1h15m48.685090583s
+2025/11/09 15:51:37 [FAIL] Request 16 | Status: 500 | Time: 1h18m21.391500291s
+2025/11/09 15:51:37 [FAIL] Request 39 | Status: 500 | Time: 1h18m21.394463166s
+2025/11/09 15:51:37 [FAIL] Request 44 | Status: 500 | Time: 1h18m21.408487167s
+2025/11/09 15:51:37 [FAIL] Request 6 | Status: 500 | Time: 1h18m21.409747083s
+2025/11/09 15:51:37 [FAIL] Request 10 | Status: 500 | Time: 1h18m21.409322417s
+2025/11/09 15:51:37 [FAIL] Request 83 | Status: 500 | Time: 1h18m21.409209792s
+2025/11/09 15:51:37 [FAIL] Request 50 | Status: 500 | Time: 1h18m21.409279958s
+2025/11/09 15:51:53 [FAIL] Request 51 | Status: 500 | Time: 1h18m37.526569959s
+2025/11/09 15:51:53 [FAIL] Request 85 | Status: 500 | Time: 1h18m37.552273458s
+2025/11/09 15:51:53 [FAIL] Request 5 | Status: 500 | Time: 1h18m37.552541292s
+2025/11/09 15:51:53 [FAIL] Request 19 | Status: 500 | Time: 1h18m37.552538625s
+2025/11/09 15:51:56 [FAIL] Request 98 | Status: 500 | Time: 1h18m40.688410583s
+2025/11/09 15:51:56 [FAIL] Request 76 | Status: 500 | Time: 1h18m40.688400125s
+2025/11/09 15:51:56 [FAIL] Request 21 | Status: 500 | Time: 1h18m40.688734625s
+2025/11/09 15:51:56 [FAIL] Request 92 | Status: 500 | Time: 1h18m40.68870275s
+2025/11/09 15:51:56 [FAIL] Request 40 | Status: 500 | Time: 1h18m40.689095167s
+2025/11/09 15:51:56 [FAIL] Request 91 | Status: 500 | Time: 1h18m40.688769584s
+2025/11/09 15:51:56 [FAIL] Request 29 | Status: 500 | Time: 1h18m40.688694791s
+2025/11/09 15:51:56 [FAIL] Request 1 | Status: 500 | Time: 1h18m40.689255209s
+2025/11/09 15:51:56 [FAIL] Request 31 | Status: 500 | Time: 1h18m40.689022041s
+2025/11/09 15:51:56 [FAIL] Request 57 | Status: 500 | Time: 1h18m40.689164167s
+2025/11/09 15:51:56 [FAIL] Request 96 | Status: 500 | Time: 1h18m40.688942334s
+2025/11/09 15:51:56 [FAIL] Request 34 | Status: 500 | Time: 1h18m40.689227667s
+2025/11/09 15:51:56 [FAIL] Request 88 | Status: 500 | Time: 1h18m40.688847125s
+2025/11/09 15:51:56 [FAIL] Request 95 | Status: 500 | Time: 1h18m40.688873s
+2025/11/09 15:51:56 [FAIL] Request 30 | Status: 500 | Time: 1h18m40.689159916s
+2025/11/09 15:51:56 [FAIL] Request 38 | Status: 500 | Time: 1h18m40.689253541s
+2025/11/09 15:51:56 [FAIL] Request 74 | Status: 500 | Time: 1h18m40.688401292s
+2025/11/09 15:51:56 [FAIL] Request 64 | Status: 500 | Time: 1h18m40.6887945s
+2025/11/09 15:51:56 [FAIL] Request 45 | Status: 500 | Time: 1h18m40.689038s
+2025/11/09 15:51:56 [FAIL] Request 49 | Status: 500 | Time: 1h18m40.689321208s
+2025/11/09 15:51:56 [FAIL] Request 37 | Status: 500 | Time: 1h18m40.689300792s
+2025/11/09 15:51:56 [FAIL] Request 60 | Status: 500 | Time: 1h18m40.688888292s
+2025/11/09 15:51:56 [FAIL] Request 23 | Status: 500 | Time: 1h18m40.688886292s
+2025/11/09 15:51:56 [FAIL] Request 59 | Status: 500 | Time: 1h18m40.688896417s
+2025/11/09 15:51:56 [FAIL] Request 89 | Status: 500 | Time: 1h18m40.688706791s
+2025/11/09 15:51:56 [FAIL] Request 52 | Status: 500 | Time: 1h18m40.689328959s
+2025/11/09 15:51:56 [FAIL] Request 61 | Status: 500 | Time: 1h18m40.689258584s
+2025/11/09 15:51:56 [FAIL] Request 53 | Status: 500 | Time: 1h18m40.689345083s
+2025/11/09 15:51:56 [FAIL] Request 46 | Status: 500 | Time: 1h18m40.689422292s
+2025/11/09 15:51:56 [FAIL] Request 47 | Status: 500 | Time: 1h18m40.689407542s
+2025/11/09 15:51:56 [FAIL] Request 62 | Status: 500 | Time: 1h18m40.68913825s
+2025/11/09 15:51:56 [FAIL] Request 99 | Status: 500 | Time: 1h18m40.688996166s
+2025/11/09 15:51:56 [FAIL] Request 14 | Status: 500 | Time: 1h18m40.689473917s
+2025/11/09 15:51:56 [FAIL] Request 84 | Status: 500 | Time: 1h18m40.689351583s
+2025/11/09 15:51:56 [FAIL] Request 75 | Status: 500 | Time: 1h18m40.688931917s
+2025/11/09 15:51:56 [FAIL] Request 13 | Status: 500 | Time: 1h18m40.689496458s
+2025/11/09 15:51:56 [FAIL] Request 55 | Status: 500 | Time: 1h18m40.689548541s
+2025/11/09 15:51:56 [FAIL] Request 36 | Status: 500 | Time: 1h18m40.689271292s
+2025/11/09 15:51:56 [FAIL] Request 24 | Status: 500 | Time: 1h18m40.689089s
+2025/11/09 15:51:56 [FAIL] Request 79 | Status: 500 | Time: 1h18m40.688890458s
+2025/11/09 15:51:56 [FAIL] Request 82 | Status: 500 | Time: 1h18m40.688853875s
+2025/11/09 15:51:56 [FAIL] Request 42 | Status: 500 | Time: 1h18m40.68948375s
+2025/11/09 15:51:56 [FAIL] Request 86 | Status: 500 | Time: 1h18m40.68938525s
+2025/11/09 15:51:56 [FAIL] Request 65 | Status: 500 | Time: 1h18m40.688981s
+2025/11/09 15:51:56 [FAIL] Request 66 | Status: 500 | Time: 1h18m40.688931666s
+2025/11/09 15:51:56 [FAIL] Request 35 | Status: 500 | Time: 1h18m40.689394209s
+2025/11/09 15:51:56 [FAIL] Request 48 | Status: 500 | Time: 1h18m40.689529916s
+2025/11/09 15:51:56 [FAIL] Request 20 | Status: 500 | Time: 1h18m40.689459792s
+2025/11/09 15:51:56 [FAIL] Request 56 | Status: 500 | Time: 1h18m40.6895975s
+2025/11/09 15:51:56 [FAIL] Request 77 | Status: 500 | Time: 1h18m40.688981667s
+2025/11/09 15:51:56 [FAIL] Request 68 | Status: 500 | Time: 1h18m40.68886225s
+2025/11/09 15:51:56 [FAIL] Request 90 | Status: 500 | Time: 1h18m40.688910042s
+2025/11/09 15:51:56 [FAIL] Request 41 | Status: 500 | Time: 1h18m40.689586541s
+2025/11/09 15:51:56 [FAIL] Request 63 | Status: 500 | Time: 1h18m40.689282958s
+2025/11/09 15:51:56 [FAIL] Request 72 | Status: 500 | Time: 1h18m40.688835292s
+2025/11/09 15:51:56 [FAIL] Request 67 | Status: 500 | Time: 1h18m40.6889645s
+2025/11/09 15:51:56 [FAIL] Request 22 | Status: 500 | Time: 1h18m40.689298167s
+2025/11/09 15:51:56 [FAIL] Request 27 | Status: 500 | Time: 1h18m40.689145791s
+2025/11/09 15:51:56 [FAIL] Request 28 | Status: 500 | Time: 1h18m40.689145958s
+2025/11/09 15:51:56 [FAIL] Request 78 | Status: 500 | Time: 1h18m40.689043542s
+2025/11/09 15:51:56 [FAIL] Request 69 | Status: 500 | Time: 1h18m40.688915541s
+2025/11/09 15:51:56 [FAIL] Request 15 | Status: 500 | Time: 1h18m40.689625959s
+2025/11/09 15:51:56 [FAIL] Request 58 | Status: 500 | Time: 1h18m40.689596584s
+2025/11/09 15:51:56 [FAIL] Request 54 | Status: 500 | Time: 1h18m40.690106084s
+2025/11/09 15:51:56 [FAIL] Request 80 | Status: 500 | Time: 1h18m40.689023333s
+2025/11/09 15:51:56 [FAIL] Request 94 | Status: 500 | Time: 1h18m40.68923225s
+2025/11/09 15:51:56 [FAIL] Request 70 | Status: 500 | Time: 1h18m40.688934208s
+2025/11/09 15:51:56 [FAIL] Request 71 | Status: 500 | Time: 1h18m40.688934833s
+2025/11/09 15:51:56 [FAIL] Request 87 | Status: 500 | Time: 1h18m40.689238583s
+2025/11/09 15:51:56 [FAIL] Request 81 | Status: 500 | Time: 1h18m40.689134875s
+2025/11/09 15:51:56 [FAIL] Request 26 | Status: 500 | Time: 1h18m40.688904875s
+2025/11/09 15:51:56 [FAIL] Request 97 | Status: 500 | Time: 1h18m40.689499291s
+2025/11/09 15:51:56 [FAIL] Request 73 | Status: 500 | Time: 1h18m40.688844333s
+2025/11/09 15:51:56 [FAIL] Request 93 | Status: 500 | Time: 1h18m40.68937275s
+2025/11/09 15:51:56 [FAIL] Request 25 | Status: 500 | Time: 1h18m40.689103042s
+2025/11/09 15:51:56 
+=====================================================
+          Performance Test Summary
+=====================================================
+Test Type:         Parallel Fibonacci
+Concurrency Level: 100
+Timestamp:         Sun, 09 Nov 2025 15:51:56 IST
+-----------------------------------------------------
+Total Requests:    100
+Successful:        14
+Failed:            86
+Total Test Time:   4720.6931s
+-----------------------------------------------------
+Response Times:
+  Average:         3047133.6416ms
+  Min:             1976910.7230ms
+  Max:             4548685.0900ms
+  RPS (Req/Sec):   0.02
+=====================================================
+
+2025/11/09 15:51:56 
+✅ All tests completed.

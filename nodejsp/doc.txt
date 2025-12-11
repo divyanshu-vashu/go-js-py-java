@@ -1,0 +1,14 @@
+~/Documents/Coding/project/blog/nodejsp ❯ node poc.js
+
+Running fib...
+fib(1) = 1 in time taken 0.0070409999999974104 ms
+fib(10) = 55 in time taken 0.008749999999999147 ms
+fib(25) = 75025 in time taken 1.6364160000000005 ms
+fib(37) = 24157817 in time taken 220.903458 ms
+fib(43) = 433494437 in time taken 3965.146584 ms
+fib(46) = 1836311903 in time taken 17038.9905 ms
+fib(48) = 4807526976 in time taken 57480.768665999996 ms
+fib(50) = 12586269025 in time taken 207624.027375 ms
+fib(100) is taking too long
+
+all task completed

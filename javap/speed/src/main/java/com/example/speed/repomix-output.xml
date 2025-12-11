@@ -1,0 +1,218 @@
+This file is a merged representation of the entire codebase, combined into a single document by Repomix.
+
+<file_summary>
+This section contains a summary of this file.
+
+<purpose>
+This file contains a packed representation of the entire repository's contents.
+It is designed to be easily consumable by AI systems for analysis, code review,
+or other automated processes.
+</purpose>
+
+<file_format>
+The content is organized as follows:
+1. This summary section
+2. Repository information
+3. Directory structure
+4. Repository files (if enabled)
+4. Repository files, each consisting of:
+  - File path as an attribute
+  - Full contents of the file
+</file_format>
+
+<usage_guidelines>
+- This file should be treated as read-only. Any changes should be made to the
+  original repository files, not this packed version.
+- When processing this file, use the file path to distinguish
+  between different files in the repository.
+- Be aware that this file may contain sensitive information. Handle it with
+  the same level of security as you would the original repository.
+</usage_guidelines>
+
+<notes>
+- Some files may have been excluded based on .gitignore rules and Repomix's configuration
+- Binary files are not included in this packed representation. Please refer to the Repository Structure section for a complete list of file paths, including binary files
+- Files matching patterns in .gitignore are excluded
+- Files matching default ignore patterns are excluded
+- Files are sorted by Git change count (files with more changes are at the bottom)
+</notes>
+
+<additional_info>
+
+</additional_info>
+
+</file_summary>
+
+<directory_structure>
+FibonacciService.java
+SpeedApplication.java
+SpeedController.java
+</directory_structure>
+
+<files>
+This section contains the contents of the repository's files.
+
+<file path="FibonacciService.java">
+package com.example.speed;
+
+import org.springframework.stereotype.Service;
+
+import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
+import java.util.concurrent.Callable;
+import java.util.concurrent.ExecutorService;
+import java.util.concurrent.Future;
+import java.util.stream.Collectors;
+
+@Service
+public class FibonacciService {
+
+    // Naive, CPU-bound recursive Fibonacci function
+    public long fib(int n) {
+        if (n <= 1) return n;
+        return fib(n - 1) + fib(n - 2);
+    }
+
+    public List<Integer> countVowels(String paragraph) {
+        List<Integer> vowelCounts = new ArrayList<>();
+        String vowels = "aeiouAEIOU";
+
+        // Split by period, question mark, or exclamation point
+        String[] sentences = paragraph.split("[.?!]");
+
+        for (String sentence : sentences) {
+            String trimmedSentence = sentence.trim();
+            if (!trimmedSentence.isEmpty()) {
+                long count = trimmedSentence.chars()
+                        .filter(c -> vowels.indexOf(c) != -1)
+                        .count();
+                vowelCounts.add((int) count);
+            }
+        }
+        return vowelCounts;
+    }
+
+    public Map<String, Object> calculateFibConcurrently(List<Integer> numbers, ExecutorService executor) {
+        // Create a list of tasks to be executed.
+        // Each task will calculate one Fibonacci number.
+        List<Callable<Map.Entry<Integer, Object>>> tasks = new ArrayList<>();
+
+        for (int n : numbers) {
+            tasks.add(() -> {
+                System.out.printf("[Thread %d] Starting fib(%d)...%n", Thread.currentThread().getId(), n);
+                // Safety check for very large numbers that would take too long
+                if (n > 50) {
+                    System.out.printf("[Thread %d] Skipping fib(%d) as it is too large.%n", Thread.currentThread().getId(), n);
+                    return Map.entry(n, "skipped (too large)");
+                }
+                long result = fib(n);
+                System.out.printf("[Thread %d] Finished fib(%d).%n", Thread.currentThread().getId(), n);
+                return Map.entry(n, result);
+            });
+        }
+
+        Map<String, Object> finalResults = new HashMap<>();
+        try {
+            // This is a blocking call. The request thread will wait here until
+            // all submitted tasks in the list have completed.
+            List<Future<Map.Entry<Integer, Object>>> futures = executor.invokeAll(tasks);
+
+            // Process the results from the Future objects
+            for (Future<Map.Entry<Integer, Object>> future : futures) {
+                Map.Entry<Integer, Object> resultEntry = future.get();
+                finalResults.put(String.valueOf(resultEntry.getKey()), resultEntry.getValue());
+            }
+        } catch (Exception e) {
+            // In a real app, handle this exception more gracefully
+            e.printStackTrace();
+            Thread.currentThread().interrupt(); // Restore the interrupted status
+        }
+        return finalResults;
+    }
+}
+</file>
+
+<file path="SpeedApplication.java">
+package com.example.speed;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.context.annotation.Bean;
+import org.springframework.scheduling.annotation.EnableAsync;
+
+import java.util.concurrent.ExecutorService;
+import java.util.concurrent.Executors;
+
+@SpringBootApplication
+public class SpeedApplication {
+
+    public static void main(String[] args) {
+        SpringApplication.run(SpeedApplication.class, args);
+    }
+
+    @Bean(destroyMethod = "shutdown")
+    public ExecutorService taskExecutor() {
+        // Creates a thread pool that reuses a fixed number of threads
+        // operating off a shared unbounded queue.
+        // We use the number of available processors to size the pool optimally.
+        return Executors.newFixedThreadPool(Runtime.getRuntime().availableProcessors());
+    }
+}
+</file>
+
+<file path="SpeedController.java">
+package com.example.speed;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.RequestBody;
+import org.springframework.web.bind.annotation.RestController;
+
+import java.util.List;
+import java.util.Map;
+import java.util.concurrent.ExecutorService;
+
+@RestController
+public class SpeedController {
+
+    private final FibonacciService fibonacciService;
+    private final ExecutorService taskExecutor;
+
+    // Spring injects the service and executor bean automatically
+    @Autowired
+    public SpeedController(FibonacciService fibonacciService, ExecutorService taskExecutor) {
+        this.fibonacciService = fibonacciService;
+        this.taskExecutor = taskExecutor;
+    }
+
+    @GetMapping("/")
+    public String index() {
+        return "Hello World";
+    }
+
+    @PostMapping(value = "/count", consumes = "text/plain", produces = "application/json")
+    public List<Integer> countVowels(@RequestBody String paragraph) {
+        return fibonacciService.countVowels(paragraph);
+    }
+
+    @PostMapping(value = "/fib", consumes = "text/plain", produces = "application/json")
+    public Map<String, Object> fibonacci(@RequestBody String paragraph) {
+        // 1. Get the numbers from the paragraph
+        List<Integer> numbers = fibonacciService.countVowels(paragraph);
+
+        System.out.printf("[Request Thread %d] Received numbers for fib: %s. Offloading to executor...%n",
+                Thread.currentThread().getId(), numbers);
+
+        // 2. Pass the numbers and the executor to the service to run them concurrently
+        Map<String, Object> results = fibonacciService.calculateFibConcurrently(numbers, taskExecutor);
+
+        System.out.printf("[Request Thread %d] All tasks completed. Sending response.%n", Thread.currentThread().getId());
+        return results;
+    }
+}
+</file>
+
+</files>

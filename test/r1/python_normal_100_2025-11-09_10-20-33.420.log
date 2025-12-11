@@ -1,0 +1,17 @@
+2025/11/09 10:20:33 Starting performance test. Log file: /Users/vashusingh/Documents/Coding/project/blog/test/python_normal_100_2025-11-09_10-20-33.420.log
+2025/11/09 10:20:33 Configuration: mode=normal, port=8000, parallelLevels=100
+2025/11/09 10:20:33 
+=====================================================
+2025/11/09 10:20:33           Running Sequential Baseline Suite
+2025/11/09 10:20:33 =====================================================
+2025/11/09 10:20:33 
+--- Running Basic Root Test (/) ---
+2025/11/09 10:20:33 [PASS] Request for Basic Root Test (/) | Status: 200 | Time: 11.332042ms
+2025/11/09 10:20:33 
+--- Running Basic Count Test (/count) ---
+2025/11/09 10:20:33 [PASS] Request for Basic Count Test (/count) | Status: 200 | Time: 3.372584ms
+2025/11/09 10:20:33 
+--- Running Basic Fib Test (/fib) ---
+2025/11/09 10:20:33 [FAIL] Request for Basic Fib Test (/fib) | Status: 500 | Time: 18.817708ms
+2025/11/09 10:20:33 
+✅ All tests completed.

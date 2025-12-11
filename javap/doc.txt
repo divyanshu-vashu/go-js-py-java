@@ -1,0 +1,15 @@
+~/Documents/Coding/project/blog/javap ❯ java FibThreaded 
+
+Running Fibonacci tasks using threads...
+
+fib(1) = 1 in time taken 0.0002 ms
+fib(25) = 75025 in time taken 0.8681 ms
+fib(10) = 55 in time taken 0.0068 ms
+fib(100) is taking too long
+fib(37) = 24157817 in time taken 85.6145 ms
+fib(43) = 433494437 in time taken 1416.3645 ms
+fib(46) = 1836311903 in time taken 6050.5299 ms
+fib(48) = 4807526976 in time taken 15365.4627 ms
+fib(50) = 12586269025 in time taken 39399.1702 ms
+
+✅ All tasks completed.

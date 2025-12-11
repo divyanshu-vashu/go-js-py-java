@@ -1,0 +1,15 @@
+~/Documents/Coding/project/blog ❯ python3 pythonp/poc.py 
+
+Running Fibonacci tasks using threads...
+
+fib(1) = 1 in time taken 0.0003 ms
+fib(10) = 55 in time taken 0.0112 ms
+fib(25) = 75025 in time taken 21.5741 ms
+fib(100) is taking too long
+fib(37) = 24157817 in time taken 15883.1584 ms = 15.8831584 s
+fib(43) = 433494437 in time taken 233475.5343 ms = 233.4755343 s = 3.883 min
+fib(46) = 1836311903 in time taken 795041.4591 ms = 795.0414591 s = 13.2507 min
+fib(48) = 4807526976 in time taken 1588703.2700 ms = 1588.70327 s = 26.4784 min
+fib(50) = 12586269025 in time taken 2630991.4217 ms = 2630.9914217 s = 43.8499 min
+
+✅ All tasks completed.

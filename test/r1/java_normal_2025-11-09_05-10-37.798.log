@@ -1,0 +1,17 @@
+2025/11/09 05:10:37 Starting performance test. Log file: /Users/vashusingh/Documents/Coding/project/blog/test/java_normal_2025-11-09_05-10-37.798.log
+2025/11/09 05:10:37 Configuration: mode=normal, port=8080, parallelLevels=[10]
+2025/11/09 05:10:37 
+=====================================================
+2025/11/09 05:10:37           Running Sequential Baseline Suite
+2025/11/09 05:10:37 =====================================================
+2025/11/09 05:10:37 
+--- Running Basic Root Test (/) ---
+2025/11/09 05:10:37 [PASS] Request for Basic Root Test (/) | Status: 200 | Time: 106.44125ms
+2025/11/09 05:10:37 
+--- Running Basic Count Test (/count) ---
+2025/11/09 05:10:37 [PASS] Request for Basic Count Test (/count) | Status: 200 | Time: 18.307166ms
+2025/11/09 05:10:37 
+--- Running Basic Fib Test (/fib) ---
+2025/11/09 05:10:58 [PASS] Request for Basic Fib Test (/fib) | Status: 200 | Time: 20.106618542s
+2025/11/09 05:10:58 
+✅ All tests completed.
